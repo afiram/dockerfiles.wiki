@@ -5,6 +5,9 @@ Welcome to the dockerfiles wiki!
 - https://blog.replicated.com/2016/02/05/refactoring-a-dockerfile-for-image-size/
 - http://jasonwilder.com/blog/2014/08/19/squashing-docker-images/
 
+
+## Clean up when build
+
 ```
 # alpine build
 RUN apk add --no-cache --virtual .build-deps \
