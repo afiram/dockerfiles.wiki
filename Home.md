@@ -13,3 +13,10 @@ RUN apk add --no-cache --virtual .build-deps \
     && rm -rf /var/cache/apk/*
 ```
 
+```
+# apt
+ RUN apt-get install -y curl
+ # add pkg
+ RUN apt-get remove -y curl
+ RUN rm -rf /var/lib/apt/lists/*
+```
